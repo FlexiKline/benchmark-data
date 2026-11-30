@@ -1,5 +1,5 @@
 window.BENCHMARK_DATA = {
-  "lastUpdate": 1795774481964,
+  "lastUpdate": 1796023596594,
   "repoUrl": "https://github.com/FlexiKline/FlexiKline",
   "entries": {
     "L1 frame time (us/frame)": [
@@ -1717,6 +1717,186 @@ window.BENCHMARK_DATA = {
             "name": "frame_scenarios/load/indicators-14",
             "value": 585.8,
             "range": "±0.4%",
+            "unit": "us/frame"
+          }
+        ]
+      },
+      {
+        "commit": {
+          "author": {
+            "email": "kangqiao610@gmail.com",
+            "name": "Andy.Zhao",
+            "username": "kangqiao"
+          },
+          "committer": {
+            "email": "kangqiao610@gmail.com",
+            "name": "Andy.Zhao",
+            "username": "kangqiao"
+          },
+          "distinct": true,
+          "id": "938cdc95cfb44fb072a381b82d2784f7fa7b1728",
+          "message": "fix(flexi_kline): handle indicator taps before draw object selection and prepare 2.8.3\n\nIn Prepared, and in Exited with allowSelectWhenExit, a tap on an indicator\ncontrol such as the off-view latest price label is handled first, so it is\nno longer swallowed by a draw object with a large hit area.",
+          "timestamp": "2026-11-30T14:46:24+08:00",
+          "tree_id": "18d14b44705de81eb181635714c47b94cde9581d",
+          "url": "https://github.com/FlexiKline/FlexiKline/commit/938cdc95cfb44fb072a381b82d2784f7fa7b1728"
+        },
+        "date": 1796023596195,
+        "tool": "customSmallerIsBetter",
+        "benches": [
+          {
+            "name": "frame_variants/zoom/base",
+            "value": 111.9,
+            "range": "±7.7%",
+            "unit": "us/frame"
+          },
+          {
+            "name": "frame_variants/zoom/multi",
+            "value": 379.4,
+            "range": "±7.5%",
+            "unit": "us/frame"
+          },
+          {
+            "name": "frame_variants/resize/multi",
+            "value": 438.6,
+            "range": "±7.0%",
+            "unit": "us/frame"
+          },
+          {
+            "name": "frame_variants/candles/hollow/cw2",
+            "value": 172.2,
+            "range": "±4.0%",
+            "unit": "us/frame"
+          },
+          {
+            "name": "frame_variants/candles/ohlc/cw2",
+            "value": 144.9,
+            "range": "±2.4%",
+            "unit": "us/frame"
+          },
+          {
+            "name": "frame_variants/candles/line/cw2",
+            "value": 95.7,
+            "range": "±11.6%",
+            "unit": "us/frame"
+          },
+          {
+            "name": "paint_frame/pan/base/cw7",
+            "value": 175.5,
+            "range": "±16.0%",
+            "unit": "us/frame"
+          },
+          {
+            "name": "paint_frame/pan/base/cw2",
+            "value": 185.1,
+            "range": "±1.7%",
+            "unit": "us/frame"
+          },
+          {
+            "name": "paint_frame/cross/base/slow",
+            "value": 267.6,
+            "range": "±2.3%",
+            "unit": "us/frame"
+          },
+          {
+            "name": "paint_frame/cross/base/fast",
+            "value": 375.2,
+            "range": "±1.5%",
+            "unit": "us/frame"
+          },
+          {
+            "name": "paint_frame/pan/multi/cw7",
+            "value": 419.4,
+            "range": "±5.7%",
+            "unit": "us/frame"
+          },
+          {
+            "name": "paint_frame/pan/multi/cw2",
+            "value": 525.3,
+            "range": "±7.3%",
+            "unit": "us/frame"
+          },
+          {
+            "name": "paint_frame/cross/multi/slow",
+            "value": 444.7,
+            "range": "±1.7%",
+            "unit": "us/frame"
+          },
+          {
+            "name": "paint_frame/cross/multi/fast",
+            "value": 634.9,
+            "range": "±0.2%",
+            "unit": "us/frame"
+          },
+          {
+            "name": "frame_scenarios/scale/base",
+            "value": 209.4,
+            "range": "±1.8%",
+            "unit": "us/frame"
+          },
+          {
+            "name": "frame_scenarios/realtime/base",
+            "value": 247.7,
+            "range": "±6.3%",
+            "unit": "us/frame"
+          },
+          {
+            "name": "frame_scenarios/startup/base",
+            "value": 2175,
+            "range": "±2.8%",
+            "unit": "us"
+          },
+          {
+            "name": "frame_scenarios/scale/multi",
+            "value": 428.8,
+            "range": "±2.1%",
+            "unit": "us/frame"
+          },
+          {
+            "name": "frame_scenarios/realtime/multi",
+            "value": 478.1,
+            "range": "±8.6%",
+            "unit": "us/frame"
+          },
+          {
+            "name": "frame_scenarios/startup/multi",
+            "value": 2100,
+            "range": "±13.4%",
+            "unit": "us"
+          },
+          {
+            "name": "frame_scenarios/load/candles-40",
+            "value": 201.9,
+            "range": "±1.4%",
+            "unit": "us/frame"
+          },
+          {
+            "name": "frame_scenarios/load/candles-140",
+            "value": 227.9,
+            "range": "±7.6%",
+            "unit": "us/frame"
+          },
+          {
+            "name": "frame_scenarios/load/indicators-0",
+            "value": 105.6,
+            "range": "±4.5%",
+            "unit": "us/frame"
+          },
+          {
+            "name": "frame_scenarios/load/indicators-3",
+            "value": 237.5,
+            "range": "±3.1%",
+            "unit": "us/frame"
+          },
+          {
+            "name": "frame_scenarios/load/indicators-7",
+            "value": 393.7,
+            "range": "±4.8%",
+            "unit": "us/frame"
+          },
+          {
+            "name": "frame_scenarios/load/indicators-14",
+            "value": 664,
+            "range": "±2.3%",
             "unit": "us/frame"
           }
         ]
