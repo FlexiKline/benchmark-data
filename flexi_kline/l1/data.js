@@ -1,5 +1,5 @@
 window.BENCHMARK_DATA = {
-  "lastUpdate": 1796569340998,
+  "lastUpdate": 1796976166199,
   "repoUrl": "https://github.com/FlexiKline/FlexiKline",
   "entries": {
     "L1 frame time (us/frame)": [
@@ -2077,6 +2077,186 @@ window.BENCHMARK_DATA = {
             "name": "frame_scenarios/load/indicators-14",
             "value": 923.8,
             "range": "±4.0%",
+            "unit": "us/frame"
+          }
+        ]
+      },
+      {
+        "commit": {
+          "author": {
+            "email": "kangqiao610@gmail.com",
+            "name": "Andy.Zhao",
+            "username": "kangqiao"
+          },
+          "committer": {
+            "email": "kangqiao610@gmail.com",
+            "name": "Andy.Zhao",
+            "username": "kangqiao"
+          },
+          "distinct": true,
+          "id": "494b73b29e9bf13b1d043a7ef531ebb5dbf0651d",
+          "message": "fix(flexi_kline): ignore pointer events after the gesture detector unmounts and prepare 2.8.5\n\nUnmounting does not cancel a pointer: the Listener keeps receiving its\nlater events along the cached hit-test path. The touch detector read\nState.context for the hit slop on such a late move and crashed; it now\nskips late moves, and a late lift no longer drives a disposed controller\nwhile still finishing the drag when the controller is alive.\n\nThe non-touch detector has no pointer-up handler and its recognizers die\nwith it, so it now cancels an unfinished PaintObject drag in dispose\ninstead of leaving the controller locked, and removes its keyboard focus\nlisteners and disposes the cursor notifier.\n\nDisposing a detector only clears moveToPositionCallback when it is still\nits own, so a replacement detector on the same controller keeps it.",
+          "timestamp": "2026-12-11T15:49:27+08:00",
+          "tree_id": "5f534aa75a38f162526e1abc60f652b5cf3e1b69",
+          "url": "https://github.com/FlexiKline/FlexiKline/commit/494b73b29e9bf13b1d043a7ef531ebb5dbf0651d"
+        },
+        "date": 1796976165809,
+        "tool": "customSmallerIsBetter",
+        "benches": [
+          {
+            "name": "frame_variants/zoom/base",
+            "value": 164.8,
+            "range": "±0.0%",
+            "unit": "us/frame"
+          },
+          {
+            "name": "frame_variants/zoom/multi",
+            "value": 568.9,
+            "range": "±0.3%",
+            "unit": "us/frame"
+          },
+          {
+            "name": "frame_variants/resize/multi",
+            "value": 652.3,
+            "range": "±1.6%",
+            "unit": "us/frame"
+          },
+          {
+            "name": "frame_variants/candles/hollow/cw2",
+            "value": 240.4,
+            "range": "±3.3%",
+            "unit": "us/frame"
+          },
+          {
+            "name": "frame_variants/candles/ohlc/cw2",
+            "value": 209.9,
+            "range": "±1.2%",
+            "unit": "us/frame"
+          },
+          {
+            "name": "frame_variants/candles/line/cw2",
+            "value": 134.8,
+            "range": "±0.6%",
+            "unit": "us/frame"
+          },
+          {
+            "name": "paint_frame/pan/base/cw7",
+            "value": 227.9,
+            "range": "±6.4%",
+            "unit": "us/frame"
+          },
+          {
+            "name": "paint_frame/pan/base/cw2",
+            "value": 256.7,
+            "range": "±4.4%",
+            "unit": "us/frame"
+          },
+          {
+            "name": "paint_frame/cross/base/slow",
+            "value": 373.5,
+            "range": "±1.4%",
+            "unit": "us/frame"
+          },
+          {
+            "name": "paint_frame/cross/base/fast",
+            "value": 508.2,
+            "range": "±6.6%",
+            "unit": "us/frame"
+          },
+          {
+            "name": "paint_frame/pan/multi/cw7",
+            "value": 600.7,
+            "range": "±3.7%",
+            "unit": "us/frame"
+          },
+          {
+            "name": "paint_frame/pan/multi/cw2",
+            "value": 753.1,
+            "range": "±2.6%",
+            "unit": "us/frame"
+          },
+          {
+            "name": "paint_frame/cross/multi/slow",
+            "value": 597.5,
+            "range": "±5.6%",
+            "unit": "us/frame"
+          },
+          {
+            "name": "paint_frame/cross/multi/fast",
+            "value": 883.4,
+            "range": "±1.2%",
+            "unit": "us/frame"
+          },
+          {
+            "name": "frame_scenarios/scale/base",
+            "value": 268.8,
+            "range": "±10.9%",
+            "unit": "us/frame"
+          },
+          {
+            "name": "frame_scenarios/realtime/base",
+            "value": 301.7,
+            "range": "±2.2%",
+            "unit": "us/frame"
+          },
+          {
+            "name": "frame_scenarios/startup/base",
+            "value": 3251,
+            "range": "±10.6%",
+            "unit": "us"
+          },
+          {
+            "name": "frame_scenarios/scale/multi",
+            "value": 610,
+            "range": "±4.1%",
+            "unit": "us/frame"
+          },
+          {
+            "name": "frame_scenarios/realtime/multi",
+            "value": 660.3,
+            "range": "±0.2%",
+            "unit": "us/frame"
+          },
+          {
+            "name": "frame_scenarios/startup/multi",
+            "value": 2633,
+            "range": "±9.8%",
+            "unit": "us"
+          },
+          {
+            "name": "frame_scenarios/load/candles-40",
+            "value": 245.7,
+            "range": "±2.4%",
+            "unit": "us/frame"
+          },
+          {
+            "name": "frame_scenarios/load/candles-140",
+            "value": 297.9,
+            "range": "±0.3%",
+            "unit": "us/frame"
+          },
+          {
+            "name": "frame_scenarios/load/indicators-0",
+            "value": 143.6,
+            "range": "±3.8%",
+            "unit": "us/frame"
+          },
+          {
+            "name": "frame_scenarios/load/indicators-3",
+            "value": 321.4,
+            "range": "±0.1%",
+            "unit": "us/frame"
+          },
+          {
+            "name": "frame_scenarios/load/indicators-7",
+            "value": 570.7,
+            "range": "±1.0%",
+            "unit": "us/frame"
+          },
+          {
+            "name": "frame_scenarios/load/indicators-14",
+            "value": 890.4,
+            "range": "±0.7%",
             "unit": "us/frame"
           }
         ]
