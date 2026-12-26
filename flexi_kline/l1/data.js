@@ -1,5 +1,5 @@
 window.BENCHMARK_DATA = {
-  "lastUpdate": 1798014779105,
+  "lastUpdate": 1798291736346,
   "repoUrl": "https://github.com/FlexiKline/FlexiKline",
   "entries": {
     "L1 frame time (us/frame)": [
@@ -2623,6 +2623,192 @@ window.BENCHMARK_DATA = {
             "name": "paint_frame/cross/multi/fast",
             "value": 378.8,
             "range": "±5.6%",
+            "unit": "us/frame"
+          }
+        ]
+      },
+      {
+        "commit": {
+          "author": {
+            "email": "kangqiao610@gmail.com",
+            "name": "Andy.Zhao",
+            "username": "kangqiao"
+          },
+          "committer": {
+            "email": "kangqiao610@gmail.com",
+            "name": "Andy.Zhao",
+            "username": "kangqiao"
+          },
+          "distinct": true,
+          "id": "80cf30af1960da7293f0dff50aa81e1d490a4a1c",
+          "message": "chore(release): prepare flexi_kline 2.9.2 and flexi_painting 0.3.1",
+          "timestamp": "2026-12-25T16:33:46+08:00",
+          "tree_id": "86e3ac9ac2d0e38b2a6cdf03283a341ca02657f0",
+          "url": "https://github.com/FlexiKline/FlexiKline/commit/80cf30af1960da7293f0dff50aa81e1d490a4a1c"
+        },
+        "date": 1798291736182,
+        "tool": "customSmallerIsBetter",
+        "benches": [
+          {
+            "name": "frame_variants/zoom/base",
+            "value": 52.1,
+            "range": "±1.2%",
+            "unit": "us/frame"
+          },
+          {
+            "name": "frame_variants/zoom/multi",
+            "value": 281.6,
+            "range": "±0.9%",
+            "unit": "us/frame"
+          },
+          {
+            "name": "frame_variants/resize/multi",
+            "value": 294,
+            "range": "±2.9%",
+            "unit": "us/frame"
+          },
+          {
+            "name": "frame_variants/candles/hollow/cw2",
+            "value": 89.1,
+            "range": "±6.5%",
+            "unit": "us/frame"
+          },
+          {
+            "name": "frame_variants/candles/ohlc/cw2",
+            "value": 70.3,
+            "range": "±9.1%",
+            "unit": "us/frame"
+          },
+          {
+            "name": "frame_variants/candles/line/cw2",
+            "value": 38.5,
+            "range": "±3.9%",
+            "unit": "us/frame"
+          },
+          {
+            "name": "frame_scenarios/scale/base",
+            "value": 118.3,
+            "range": "±3.0%",
+            "unit": "us/frame"
+          },
+          {
+            "name": "frame_scenarios/realtime/base",
+            "value": 160.6,
+            "range": "±0.6%",
+            "unit": "us/frame"
+          },
+          {
+            "name": "frame_scenarios/startup/base",
+            "value": 1807,
+            "range": "±14.4%",
+            "unit": "us"
+          },
+          {
+            "name": "frame_scenarios/scale/multi",
+            "value": 318.1,
+            "range": "±1.2%",
+            "unit": "us/frame"
+          },
+          {
+            "name": "frame_scenarios/realtime/multi",
+            "value": 377.5,
+            "range": "±1.2%",
+            "unit": "us/frame"
+          },
+          {
+            "name": "frame_scenarios/startup/multi",
+            "value": 1718,
+            "range": "±7.9%",
+            "unit": "us"
+          },
+          {
+            "name": "frame_scenarios/load/candles-40",
+            "value": 47.5,
+            "range": "±0.8%",
+            "unit": "us/frame"
+          },
+          {
+            "name": "frame_scenarios/load/candles-140",
+            "value": 63.9,
+            "range": "±4.7%",
+            "unit": "us/frame"
+          },
+          {
+            "name": "frame_scenarios/load/candles-400",
+            "value": 115.1,
+            "range": "±0.2%",
+            "unit": "us/frame"
+          },
+          {
+            "name": "frame_scenarios/load/indicators-0",
+            "value": 37.7,
+            "range": "±19.4%",
+            "unit": "us/frame"
+          },
+          {
+            "name": "frame_scenarios/load/indicators-3",
+            "value": 139,
+            "range": "±4.9%",
+            "unit": "us/frame"
+          },
+          {
+            "name": "frame_scenarios/load/indicators-7",
+            "value": 275.3,
+            "range": "±3.2%",
+            "unit": "us/frame"
+          },
+          {
+            "name": "frame_scenarios/load/indicators-14",
+            "value": 519.1,
+            "range": "±2.3%",
+            "unit": "us/frame"
+          },
+          {
+            "name": "paint_frame/pan/base/cw7",
+            "value": 105.3,
+            "range": "±15.2%",
+            "unit": "us/frame"
+          },
+          {
+            "name": "paint_frame/pan/base/cw2",
+            "value": 88.4,
+            "range": "±7.1%",
+            "unit": "us/frame"
+          },
+          {
+            "name": "paint_frame/cross/base/slow",
+            "value": 102.9,
+            "range": "±6.8%",
+            "unit": "us/frame"
+          },
+          {
+            "name": "paint_frame/cross/base/fast",
+            "value": 201.4,
+            "range": "±2.6%",
+            "unit": "us/frame"
+          },
+          {
+            "name": "paint_frame/pan/multi/cw7",
+            "value": 312.1,
+            "range": "±6.1%",
+            "unit": "us/frame"
+          },
+          {
+            "name": "paint_frame/pan/multi/cw2",
+            "value": 405,
+            "range": "±2.2%",
+            "unit": "us/frame"
+          },
+          {
+            "name": "paint_frame/cross/multi/slow",
+            "value": 243,
+            "range": "±7.8%",
+            "unit": "us/frame"
+          },
+          {
+            "name": "paint_frame/cross/multi/fast",
+            "value": 393.8,
+            "range": "±1.0%",
             "unit": "us/frame"
           }
         ]
